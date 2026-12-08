@@ -1,0 +1,6 @@
+{
+  "name": "Vida no Guetto",
+  "description": "Jogo multiplayer 3D de roleplay em mundo aberto inspirado em Los Santos e Vida na Banda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

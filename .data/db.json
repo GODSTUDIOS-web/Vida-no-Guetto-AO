@@ -1,0 +1,714 @@
+{
+  "users": [
+    {
+      "id": "user_demo_1",
+      "username": "cidadao_ls",
+      "email": "cidadao@vidanoguetto.local",
+      "passwordHash": "c8d5cd3e3ba518c36d7924a0c5a297b2:906dd7e427282ad8ffae7ebd1d0ed18c1a22a0a7f59e65690d85d32ea3e9ccf5b8755819dd46092726b8ceb144d1b9a1204becdb171c4fcf47a10de8c6e9bea5",
+      "role": "admin",
+      "recoveryCode": "LS-2026",
+      "createdAt": "2026-12-07T09:13:48.949Z"
+    },
+    {
+      "id": "user_admin_1",
+      "username": "admin",
+      "email": "admin@vidanoguetto.local",
+      "passwordHash": "f4775057998bfcb1a5412c6cbcb625d3:da9d37168d338af8e47b8c547e1e1096d010ba3430f86f69e49a48230d4058bf01943ba733eecc794e4a79818837bb5a8a85508bfcc30be47e8929026fb7e207",
+      "role": "admin",
+      "recoveryCode": "ADMIN-LS",
+      "createdAt": "2026-12-07T09:13:49.018Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "bfa9f4a6884cf665f3b8570bd5270b37506a316b58e55526",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797239635732
+    },
+    {
+      "token": "ed7824ee50e1dd6b9998d1dde2e55dbb073102f01592d787",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797239664737
+    },
+    {
+      "token": "10761eb3edf2b5b34550876bd6b5ac9b56596b9b74da8f82",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797239692502
+    },
+    {
+      "token": "6fe143da2dc40c60512f9411c7e256e83c7badfc5b313053",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797239782299
+    },
+    {
+      "token": "9605c5fd4e84c995517079511f42961382f71734bedfb4d6",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797239841243
+    },
+    {
+      "token": "39c9df66ccca08117551c97d30d771986b41dd2edb7c9b07",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797239901758
+    },
+    {
+      "token": "09b0b599b16868ec0b6f260e070ebf63805b9b848955f1c1",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797240230253
+    },
+    {
+      "token": "1efd5161dfbecea03d1f38ae62b9f971b071734fdc47822c",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797241108693
+    },
+    {
+      "token": "6b71041df0928eb85c77cc81c0e23d7439b127c5447fbb13",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797241255777
+    },
+    {
+      "token": "8acf24bf7ee8d5708bc0326aa1f1850c9227dec2308daab1",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797241362404
+    },
+    {
+      "token": "493900174d37d354441b51fe19d71f46e9588c95159ef4a1",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797243249408
+    },
+    {
+      "token": "f816f8e6f181dbc0a1a3fb5472c21f3f9b96ffe50966dd13",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797243307199
+    },
+    {
+      "token": "a9c7f528757f551b855642f683aad7d70cef85440c21596a",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797243367640
+    },
+    {
+      "token": "5d60f153ccbc2d4f64da7d01044c0fdcbaeb9b005d90eb37",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797243427068
+    },
+    {
+      "token": "abe4627529438b79380b2bb9bd2116b7151b1ebfd6a18fd4",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797243499740
+    },
+    {
+      "token": "89889976042b58ca722b3ba45937f590bfcb73b9ace71ccd",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797322814695
+    },
+    {
+      "token": "b12680d51c761d955c480cbaf082a96dbc59b0559a927d01",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797322858891
+    },
+    {
+      "token": "4cbfcf067b1c1273c502ae064ac25d166b991b7df37a043b",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797322944888
+    },
+    {
+      "token": "533233fdf8f0529817a3bfc953b606613744bc98fc4c6cb5",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323004990
+    },
+    {
+      "token": "10b883886bb519a178d7e4f27ac969954f38b0b93e96ad86",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323121315
+    },
+    {
+      "token": "e1ce825c47a426247af8ae2b43ba52cabdb66726838f7cb7",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323195540
+    },
+    {
+      "token": "382b236b9c7e8269cd940ae87080c3807bb2e6bc47c96ae4",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323280610
+    },
+    {
+      "token": "e9db5028f7c8ab24c08ec4be63702c514d3287b76f3514cc",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323380308
+    },
+    {
+      "token": "7bf4d3e65d6179d22fd9e5ca01118293fa205cc349f6b87d",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323410573
+    },
+    {
+      "token": "dbe2bb095fe1128996c220d147ed9781ee77e75a80cbb0a1",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323471250
+    },
+    {
+      "token": "129a9b5b08c6560fa5f1bbef11305baa7457fb956b7b6657",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323530493
+    },
+    {
+      "token": "27b6e62bc6518b444eac9b965cb6e883708441e96e3df645",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323588333
+    },
+    {
+      "token": "1a536eaf14cfbbb95d21b970c4a671cb0b81f21313a4d9d7",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323640731
+    },
+    {
+      "token": "58fed8fd3e7dfff36404dbc95e065c68db1d0f8b0485759e",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323689415
+    },
+    {
+      "token": "aee97d180c5a4b16b376e6a9a80b16097be865a5df9bb9a9",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323750407
+    },
+    {
+      "token": "a16d4cc70547fda3fa529fb2aebaf76c33dfb6cb68fc1f26",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323830255
+    },
+    {
+      "token": "694a5eba9b6352f00cc72385dc85afa631f4d4a94763a1c0",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797323905965
+    },
+    {
+      "token": "389557230a5e78e86ddc3e203c0be49543b73cda14c6161e",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797324015356
+    },
+    {
+      "token": "dc4abb0cdfdbb36cce3636f5003bd7280665181d97536de0",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797324103771
+    },
+    {
+      "token": "f2d40d8a2ba10cc97ade3a29ee2ba276e654d74d3a02096d",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797324185850
+    },
+    {
+      "token": "6aea8e827e99e5e48030d2b0440be851c45cc7c0a9234cda",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797324264992
+    },
+    {
+      "token": "598557dcc844bd392a79b1675b4252cae3460ae287f41620",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797324401199
+    },
+    {
+      "token": "e3a816a6343cf39271203f1dd13e971f956b6b3a01cdac07",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797324487308
+    },
+    {
+      "token": "8d394a973b074d4c28e27de9fd92ad3c84ac07f1485fb185",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797324629976
+    },
+    {
+      "token": "ac3feeccfb7aeb5a4af72c34d581c8a986da4bf7fa90e241",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797324715174
+    },
+    {
+      "token": "3fc4d7ed6c4df93f333e3eca84e54094a9dc35fac913617c",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797330198815
+    },
+    {
+      "token": "97816f3949da2093aa14ba4ec85954ff71d29491c87ebd18",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797330217575
+    },
+    {
+      "token": "5c046aab0c4ddb90dc7c0f43560011e427a18ad09197a099",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797330301869
+    },
+    {
+      "token": "cefade34b744c486bf9ac8deeab584d1af45fb24ec6023c8",
+      "userId": "user_demo_1",
+      "characterId": "char_demo_1",
+      "expiresAt": 1797330344341
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_demo_1",
+      "userId": "user_demo_1",
+      "name": "CJ_Guetto",
+      "role": "admin",
+      "level": 2,
+      "xp": 40,
+      "hp": 100,
+      "maxHp": 100,
+      "stamina": 100,
+      "cash": 1350,
+      "bankBalance": 1800,
+      "jobId": "entregador",
+      "jobLevel": 1,
+      "appearance": {
+        "skinColor": "#d9a077",
+        "shirtColor": "#e11d48",
+        "pantsColor": "#1e3a5f",
+        "shoesColor": "#f8fafc",
+        "hatStyle": "none",
+        "hatColor": "#be123c",
+        "glasses": false,
+        "modelId": "girl_casual_01"
+      },
+      "spouseName": null,
+      "friends": [
+        "Sweet_LS",
+        "Kendl_Orla"
+      ],
+      "warnings": 0,
+      "bannedUntil": null,
+      "hunger": 91,
+      "thirst": 89
+    },
+    {
+      "id": "char_admin_1",
+      "userId": "user_admin_1",
+      "name": "Admin_LosSantos",
+      "role": "admin",
+      "level": 10,
+      "xp": 0,
+      "hp": 100,
+      "maxHp": 100,
+      "stamina": 100,
+      "cash": 5000,
+      "bankBalance": 50000,
+      "jobId": null,
+      "jobLevel": 5,
+      "appearance": {
+        "skinColor": "#8d5524",
+        "shirtColor": "#f59e0b",
+        "pantsColor": "#1e293b",
+        "shoesColor": "#f8fafc",
+        "hatStyle": "none",
+        "hatColor": "#15803d",
+        "glasses": true
+      },
+      "spouseName": null,
+      "friends": [],
+      "warnings": 0,
+      "bannedUntil": null,
+      "hunger": 92,
+      "thirst": 90
+    }
+  ],
+  "positions": {
+    "npc_sweet": {
+      "id": "npc_sweet",
+      "name": "Sweet_LS",
+      "x": -39.396833940515826,
+      "y": 0,
+      "z": 33.048471721199384,
+      "rotY": 2.4262247510177253,
+      "anim": "walk",
+      "inVehicleId": null,
+      "appearance": {
+        "skinColor": "#784421",
+        "shirtColor": "#15803d",
+        "pantsColor": "#1f2937",
+        "shoesColor": "#e5e7eb",
+        "hatStyle": "cap",
+        "hatColor": "#14532d",
+        "glasses": false
+      },
+      "isNpcCitizen": true,
+      "lastSeen": 1796725553270
+    },
+    "npc_kendl": {
+      "id": "npc_kendl",
+      "name": "Kendl_Orla",
+      "x": 23.673735087522644,
+      "y": 0,
+      "z": -12,
+      "rotY": -1.5707963267948966,
+      "anim": "walk",
+      "inVehicleId": null,
+      "appearance": {
+        "skinColor": "#a1663c",
+        "shirtColor": "#f59e0b",
+        "pantsColor": "#334155",
+        "shoesColor": "#f8fafc",
+        "hatStyle": "none",
+        "hatColor": "#000000",
+        "glasses": true
+      },
+      "isNpcCitizen": true,
+      "lastSeen": 1796725553270
+    },
+    "npc_cesar": {
+      "id": "npc_cesar",
+      "name": "Cesar_Vialpando",
+      "x": 34,
+      "y": 0,
+      "z": 26,
+      "rotY": 2.3,
+      "anim": "idle",
+      "inVehicleId": null,
+      "appearance": {
+        "skinColor": "#c68642",
+        "shirtColor": "#e2e8f0",
+        "pantsColor": "#1e293b",
+        "shoesColor": "#111827",
+        "hatStyle": "bandana",
+        "hatColor": "#0ea5e9",
+        "glasses": true
+      },
+      "isNpcCitizen": true,
+      "lastSeen": 1796725553270
+    },
+    "char_demo_1": {
+      "id": "char_demo_1",
+      "name": "CJ_Guetto",
+      "x": 36.23829866983252,
+      "y": 0,
+      "z": -24.327248546737874,
+      "rotY": -26.856676813279183,
+      "anim": "idle",
+      "animClipId": "ped:woman_idlestance",
+      "animSpeed": 1,
+      "inVehicleId": null,
+      "appearance": {
+        "skinColor": "#d9a077",
+        "shirtColor": "#e11d48",
+        "pantsColor": "#1e3a5f",
+        "shoesColor": "#f8fafc",
+        "hatStyle": "none",
+        "hatColor": "#be123c",
+        "glasses": false,
+        "modelId": "girl_casual_01"
+      },
+      "lastSeen": 1796725553270
+    }
+  },
+  "jobs": [
+    {
+      "id": "entregador",
+      "title": "Entregador Express",
+      "category": "Logística",
+      "description": "Retire encomendas nas Docas Sul e entregue nos bairros de Los Santos.",
+      "baseSalary": 450,
+      "xpReward": 40,
+      "district": "Orla Sul & Docas",
+      "pickupX": 46,
+      "pickupZ": 46,
+      "targetX": -36,
+      "targetZ": 34
+    },
+    {
+      "id": "motorista",
+      "title": "Motorista Urbano",
+      "category": "Transporte",
+      "description": "Faça rotas entre o Guetto Sul e o Centro Financeiro transportando passageiros.",
+      "baseSalary": 580,
+      "xpReward": 55,
+      "district": "Centro Financeiro",
+      "pickupX": -20,
+      "pickupZ": 18,
+      "targetX": 12,
+      "targetZ": -44
+    },
+    {
+      "id": "mecanico",
+      "title": "Mecânico de Bairro",
+      "category": "Serviços",
+      "description": "Atenda chamados de reparo e revisão mecânica pela cidade.",
+      "baseSalary": 640,
+      "xpReward": 65,
+      "district": "Guetto Sul (Grove)",
+      "pickupX": -48,
+      "pickupZ": 16,
+      "targetX": 34,
+      "targetZ": 18
+    },
+    {
+      "id": "paramedico",
+      "title": "Paramédico All Saints",
+      "category": "Saúde",
+      "description": "Preste socorro rápido entre os distritos e o Hospital All Saints.",
+      "baseSalary": 750,
+      "xpReward": 80,
+      "district": "Centro Financeiro",
+      "pickupX": -38,
+      "pickupZ": -26,
+      "targetX": 28,
+      "targetZ": 40
+    }
+  ],
+  "properties": [
+    {
+      "id": "prop_grove_12",
+      "name": "Casa Grove Cul-de-Sac #12",
+      "district": "Guetto Sul (Grove)",
+      "type": "house",
+      "price": 4500,
+      "rentPerCycle": 180,
+      "hasGarage": true,
+      "x": -52,
+      "z": 46,
+      "ownerId": null,
+      "ownerName": null,
+      "rentedById": null,
+      "decorTheme": "classic"
+    },
+    {
+      "id": "prop_grove_18",
+      "name": "Sobrado da Esquina #18",
+      "district": "Guetto Sul (Grove)",
+      "type": "house",
+      "price": 6200,
+      "rentPerCycle": 240,
+      "hasGarage": true,
+      "x": -24,
+      "z": 52,
+      "ownerId": null,
+      "ownerName": null,
+      "rentedById": null,
+      "decorTheme": "street"
+    },
+    {
+      "id": "prop_centro_apt",
+      "name": "Loft Torre Central #402",
+      "district": "Centro Financeiro",
+      "type": "apartment",
+      "price": 12500,
+      "rentPerCycle": 480,
+      "hasGarage": true,
+      "x": 24,
+      "z": -32,
+      "ownerId": null,
+      "ownerName": null,
+      "rentedById": null,
+      "decorTheme": "modern"
+    },
+    {
+      "id": "prop_orla_villa",
+      "name": "Cobertura Orla Sul",
+      "district": "Orla Sul & Docas",
+      "type": "apartment",
+      "price": 16800,
+      "rentPerCycle": 620,
+      "hasGarage": true,
+      "x": 52,
+      "z": 24,
+      "ownerId": null,
+      "ownerName": null,
+      "rentedById": null,
+      "decorTheme": "modern"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh_seed_lowrider",
+      "ownerId": "char_demo_1",
+      "modelKey": "lowrider",
+      "name": "Savanna Lowrider",
+      "color": "#16a34a",
+      "fuel": 88,
+      "maxFuel": 100,
+      "x": -29,
+      "y": 0,
+      "z": 34,
+      "rotY": 0.6,
+      "inGarage": false
+    },
+    {
+      "id": "veh_seed_moto",
+      "ownerId": "char_demo_1",
+      "modelKey": "moto",
+      "name": "Sanchez Guetto",
+      "color": "#f59e0b",
+      "fuel": 54,
+      "maxFuel": 60,
+      "x": -16,
+      "y": 0,
+      "z": 22,
+      "rotY": -1.1,
+      "inGarage": false
+    },
+    {
+      "id": "veh_f93bf3bf",
+      "ownerId": "char_demo_1",
+      "modelKey": "sedan",
+      "name": "Premier Urbano",
+      "color": "#16a34a",
+      "fuel": 100,
+      "maxFuel": 100,
+      "x": 39.73829866983252,
+      "y": 0,
+      "z": -20.827248546737874,
+      "rotY": 0,
+      "inGarage": false
+    }
+  ],
+  "inventories": {
+    "char_demo_1": [
+      {
+        "id": "item_shirt_grove",
+        "name": "Camiseta Grove Verde",
+        "category": "clothing",
+        "quantity": 1,
+        "equipped": true,
+        "stored": false,
+        "effectLabel": "Visual Guetto Clássico"
+      },
+      {
+        "id": "item_bandana",
+        "name": "Bandana Verde Sul",
+        "category": "accessory",
+        "quantity": 1,
+        "equipped": false,
+        "stored": false,
+        "effectLabel": "Acessório de Rua"
+      },
+      {
+        "id": "item_sprunk",
+        "name": "Lata Sprunk Gelada",
+        "category": "consumable",
+        "quantity": 3,
+        "equipped": false,
+        "stored": false,
+        "effectLabel": "+25 HP ao usar"
+      },
+      {
+        "id": "item_repair",
+        "name": "Kit Reparo Rápido",
+        "category": "equipment",
+        "quantity": 1,
+        "equipped": false,
+        "stored": true,
+        "effectLabel": "Manutenção veicular"
+      }
+    ]
+  },
+  "transactions": {
+    "char_demo_1": [
+      {
+        "id": "tx_1",
+        "type": "salary",
+        "amount": 1500,
+        "description": "Bônus inicial de cidadão em Los Santos",
+        "createdAt": "2026-12-07T08:13:48.860Z"
+      },
+      {
+        "id": "tx_2",
+        "type": "deposit",
+        "amount": 5000,
+        "description": "Depósito no Banco Central",
+        "createdAt": "2026-12-07T08:43:48.861Z"
+      },
+      {
+        "id": "tx_8e26eaa8",
+        "type": "deposit",
+        "amount": 500,
+        "description": "Depósito em conta corrente",
+        "createdAt": "2026-12-07T09:17:40.968Z"
+      },
+      {
+        "id": "tx_86e62005",
+        "type": "purchase",
+        "amount": 5200,
+        "description": "Veículo: Premier Urbano",
+        "createdAt": "2026-12-08T10:25:49.703Z"
+      }
+    ]
+  },
+  "chatMessages": [
+    {
+      "id": "msg_welcome_1",
+      "senderId": "npc_sweet",
+      "senderName": "Sweet_LS",
+      "channel": "global",
+      "text": "Bem-vindo ao Vida no Guetto! Passe na praça ou pegue um corre nas Docas.",
+      "x": -36,
+      "z": 36,
+      "createdAt": "2026-12-07T09:11:48.861Z"
+    },
+    {
+      "id": "msg_welcome_2",
+      "senderId": "npc_cesar",
+      "senderName": "Cesar_Vialpando",
+      "channel": "proximity",
+      "text": "Lowrider pronto perto da rotatória do Guetto Sul!",
+      "x": 34,
+      "z": 26,
+      "createdAt": "2026-12-07T09:12:48.861Z"
+    }
+  ],
+  "bans": [],
+  "serverSettings": {
+    "serverName": "Vida no Guetto — Brasil RP #1",
+    "motd": "Roleplay clássico de Los Santos. Respeite as regras da cidade.",
+    "maxPlayers": 100,
+    "economyMultiplier": 1,
+    "dayCycleSpeed": 1,
+    "defaultWeather": "clear"
+  },
+  "adminLogs": [
+    {
+      "id": "log_init",
+      "actorName": "Sistema",
+      "action": "SERVER_BOOT",
+      "target": "Los Santos Core",
+      "createdAt": "2026-12-07T09:13:49.018Z"
+    }
+  ]
+}

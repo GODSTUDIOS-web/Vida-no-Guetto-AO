@@ -1,0 +1,2617 @@
+{
+  "version": 1,
+  "sourceLabel": "GTA V Online Original Animations to SA (SKINS edition)",
+  "coreBundleUrl": "/assets/anims/core_gameplay.json",
+  "coreBundleBytes": 425016,
+  "packs": [
+    {
+      "packId": "ped",
+      "packageName": "ped",
+      "sourceFile": "ped.ifp",
+      "jsonUrl": "/assets/anims/ped.json",
+      "format": "ANP3",
+      "animationCount": 300,
+      "bytes": 5022486,
+      "animations": [
+        {
+          "name": "abseil",
+          "duration": 0.0333,
+          "boneCount": 22
+        },
+        {
+          "name": "ARRESTgun",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "ATM",
+          "duration": 12.1667,
+          "boneCount": 22
+        },
+        {
+          "name": "BIKE_elbowL",
+          "duration": 0.95,
+          "boneCount": 26
+        },
+        {
+          "name": "BIKE_elbowR",
+          "duration": 0.95,
+          "boneCount": 26
+        },
+        {
+          "name": "BIKE_fallR",
+          "duration": 1.6167,
+          "boneCount": 26
+        },
+        {
+          "name": "BIKE_fall_off",
+          "duration": 1.0667,
+          "boneCount": 26
+        },
+        {
+          "name": "BIKE_pickupL",
+          "duration": 1.0667,
+          "boneCount": 26
+        },
+        {
+          "name": "BIKE_pickupR",
+          "duration": 1.0667,
+          "boneCount": 26
+        },
+        {
+          "name": "BIKE_pullupL",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "BIKE_pullupR",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "bomber",
+          "duration": 0.6,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_alignHI_LHS",
+          "duration": 0.7333,
+          "boneCount": 22
+        },
+        {
+          "name": "CAR_alignHI_RHS",
+          "duration": 0.7333,
+          "boneCount": 22
+        },
+        {
+          "name": "CAR_align_LHS",
+          "duration": 0.1333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_align_RHS",
+          "duration": 0.1333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_closedoorL_LHS",
+          "duration": 0.6,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_closedoorL_RHS",
+          "duration": 0.4,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_closedoor_LHS",
+          "duration": 0.6,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_closedoor_RHS",
+          "duration": 0.4,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_close_LHS",
+          "duration": 0.7333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_close_RHS",
+          "duration": 0.7333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_crawloutRHS",
+          "duration": 2.1667,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_dead_LHS",
+          "duration": 0.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_dead_RHS",
+          "duration": 0.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_doorlocked_LHS",
+          "duration": 1.3333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_doorlocked_RHS",
+          "duration": 1.3333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_fallout_LHS",
+          "duration": 0.55,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_fallout_RHS",
+          "duration": 0.55,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_getinL_LHS",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_getinL_RHS",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_getin_LHS",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_getin_RHS",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_getoutL_LHS",
+          "duration": 0.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_getoutL_RHS",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_getout_LHS",
+          "duration": 1.1167,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_getout_RHS",
+          "duration": 0.8,
+          "boneCount": 26
+        },
+        {
+          "name": "car_hookertalk",
+          "duration": 4.3,
+          "boneCount": 22
+        },
+        {
+          "name": "CAR_jackedLHS",
+          "duration": 2.9,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_jackedRHS",
+          "duration": 3.4333,
+          "boneCount": 25
+        },
+        {
+          "name": "CAR_jumpin_LHS",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_LB",
+          "duration": 0.2333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_LB_pro",
+          "duration": 0.1,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_LB_weak",
+          "duration": 0.2333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_LjackedLHS",
+          "duration": 3.55,
+          "boneCount": 33
+        },
+        {
+          "name": "CAR_LjackedRHS",
+          "duration": 3.4667,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_Lshuffle_RHS",
+          "duration": 0.4,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_Lsit",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_open_LHS",
+          "duration": 0.6833,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_open_RHS",
+          "duration": 0.6833,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_pulloutL_LHS",
+          "duration": 2.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_pulloutL_RHS",
+          "duration": 2.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_pullout_LHS",
+          "duration": 2.2833,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_pullout_RHS",
+          "duration": 2.7833,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_Qjacked",
+          "duration": 3.2833,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_rolldoor",
+          "duration": 0.6,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_rolldoorLO",
+          "duration": 0.6,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_rollout_LHS",
+          "duration": 1.6167,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_rollout_RHS",
+          "duration": 1.25,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_shuffle_RHS",
+          "duration": 0.4,
+          "boneCount": 26
+        },
+        {
+          "name": "CAR_sit",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_sitp",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_sitpLO",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_sit_pro",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_sit_weak",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "CAR_tune_radio",
+          "duration": 0.6167,
+          "boneCount": 16
+        },
+        {
+          "name": "CLIMB_idle",
+          "duration": 1.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "CLIMB_jump",
+          "duration": 0.3333,
+          "boneCount": 32
+        },
+        {
+          "name": "CLIMB_jump2fall",
+          "duration": 0.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "CLIMB_jump_B",
+          "duration": 0.7333,
+          "boneCount": 32
+        },
+        {
+          "name": "CLIMB_Pull",
+          "duration": 0.8667,
+          "boneCount": 32
+        },
+        {
+          "name": "CLIMB_Stand",
+          "duration": 0.8667,
+          "boneCount": 37
+        },
+        {
+          "name": "CLIMB_Stand_finish",
+          "duration": 0.2,
+          "boneCount": 26
+        },
+        {
+          "name": "cower",
+          "duration": 0.8,
+          "boneCount": 26
+        },
+        {
+          "name": "Crouch_Roll_L",
+          "duration": 0.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "Crouch_Roll_R",
+          "duration": 0.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "DAM_armL_frmBK",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_armL_frmFT",
+          "duration": 0.8167,
+          "boneCount": 10
+        },
+        {
+          "name": "DAM_armL_frmLT",
+          "duration": 0.6667,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_armR_frmBK",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_armR_frmFT",
+          "duration": 0.5,
+          "boneCount": 16
+        },
+        {
+          "name": "DAM_armR_frmRT",
+          "duration": 0.2667,
+          "boneCount": 26
+        },
+        {
+          "name": "DAM_LegL_frmBK",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_LegL_frmFT",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_LegL_frmLT",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_LegR_frmBK",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_LegR_frmFT",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_LegR_frmRT",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_stomach_frmBK",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_stomach_frmFT",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_stomach_frmLT",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DAM_stomach_frmRT",
+          "duration": 0.8167,
+          "boneCount": 20
+        },
+        {
+          "name": "DOOR_LHinge_O",
+          "duration": 1.0667,
+          "boneCount": 1
+        },
+        {
+          "name": "DOOR_RHinge_O",
+          "duration": 1.0667,
+          "boneCount": 1
+        },
+        {
+          "name": "DrivebyL_L",
+          "duration": 0.2,
+          "boneCount": 26
+        },
+        {
+          "name": "DrivebyL_R",
+          "duration": 0.2,
+          "boneCount": 26
+        },
+        {
+          "name": "Driveby_L",
+          "duration": 0.2,
+          "boneCount": 15
+        },
+        {
+          "name": "Driveby_R",
+          "duration": 0.2,
+          "boneCount": 15
+        },
+        {
+          "name": "DRIVE_BOAT",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "DRIVE_BOAT_back",
+          "duration": 0.1,
+          "boneCount": 32
+        },
+        {
+          "name": "DRIVE_BOAT_L",
+          "duration": 0.1,
+          "boneCount": 32
+        },
+        {
+          "name": "DRIVE_BOAT_R",
+          "duration": 0.1,
+          "boneCount": 32
+        },
+        {
+          "name": "Drive_L",
+          "duration": 0.1333,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_LO_l",
+          "duration": 0.1333,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_LO_R",
+          "duration": 0.1333,
+          "boneCount": 26
+        },
+        {
+          "name": "Drive_L_pro",
+          "duration": 0.1333,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_L_pro_slow",
+          "duration": 1.5667,
+          "boneCount": 32
+        },
+        {
+          "name": "Drive_L_slow",
+          "duration": 1.5667,
+          "boneCount": 32
+        },
+        {
+          "name": "Drive_L_weak",
+          "duration": 0.1333,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_L_weak_slow",
+          "duration": 1.5667,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_R",
+          "duration": 0.1333,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_R_pro",
+          "duration": 0.1333,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_R_pro_slow",
+          "duration": 1.4667,
+          "boneCount": 32
+        },
+        {
+          "name": "Drive_R_slow",
+          "duration": 1.4667,
+          "boneCount": 32
+        },
+        {
+          "name": "Drive_R_weak",
+          "duration": 0.1333,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_R_weak_slow",
+          "duration": 1.4667,
+          "boneCount": 37
+        },
+        {
+          "name": "Drive_truck",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "DRIVE_truck_back",
+          "duration": 0.1,
+          "boneCount": 32
+        },
+        {
+          "name": "DRIVE_truck_L",
+          "duration": 0.1333,
+          "boneCount": 32
+        },
+        {
+          "name": "DRIVE_truck_R",
+          "duration": 0.1333,
+          "boneCount": 32
+        },
+        {
+          "name": "Drown",
+          "duration": 2.5,
+          "boneCount": 26
+        },
+        {
+          "name": "DUCK_cower",
+          "duration": 0.8,
+          "boneCount": 26
+        },
+        {
+          "name": "endchat_01",
+          "duration": 2.0,
+          "boneCount": 15
+        },
+        {
+          "name": "endchat_02",
+          "duration": 2.0,
+          "boneCount": 15
+        },
+        {
+          "name": "endchat_03",
+          "duration": 2.3167,
+          "boneCount": 15
+        },
+        {
+          "name": "EV_dive",
+          "duration": 2.3167,
+          "boneCount": 22
+        },
+        {
+          "name": "EV_step",
+          "duration": 1.0667,
+          "boneCount": 26
+        },
+        {
+          "name": "facanger",
+          "duration": 0.1333,
+          "boneCount": 3
+        },
+        {
+          "name": "facgum",
+          "duration": 1.0167,
+          "boneCount": 1
+        },
+        {
+          "name": "facsurp",
+          "duration": 0.1333,
+          "boneCount": 3
+        },
+        {
+          "name": "facsurpm",
+          "duration": 0.1333,
+          "boneCount": 3
+        },
+        {
+          "name": "factalk",
+          "duration": 2.3167,
+          "boneCount": 1
+        },
+        {
+          "name": "facurios",
+          "duration": 0.1333,
+          "boneCount": 3
+        },
+        {
+          "name": "FALL_back",
+          "duration": 0.7333,
+          "boneCount": 32
+        },
+        {
+          "name": "FALL_collapse",
+          "duration": 0.8167,
+          "boneCount": 32
+        },
+        {
+          "name": "FALL_fall",
+          "duration": 0.7333,
+          "boneCount": 26
+        },
+        {
+          "name": "FALL_front",
+          "duration": 0.7333,
+          "boneCount": 26
+        },
+        {
+          "name": "FALL_glide",
+          "duration": 2.0167,
+          "boneCount": 24
+        },
+        {
+          "name": "FALL_land",
+          "duration": 0.4667,
+          "boneCount": 26
+        },
+        {
+          "name": "FALL_skyDive",
+          "duration": 1.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "Fight2Idle",
+          "duration": 1.3,
+          "boneCount": 29
+        },
+        {
+          "name": "FightA_1",
+          "duration": 0.4333,
+          "boneCount": 26
+        },
+        {
+          "name": "FightA_2",
+          "duration": 0.7667,
+          "boneCount": 26
+        },
+        {
+          "name": "FightA_3",
+          "duration": 0.8667,
+          "boneCount": 26
+        },
+        {
+          "name": "FightA_block",
+          "duration": 0.4333,
+          "boneCount": 21
+        },
+        {
+          "name": "FightA_G",
+          "duration": 0.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "FightA_M",
+          "duration": 0.4,
+          "boneCount": 15
+        },
+        {
+          "name": "FIGHTIDLE",
+          "duration": 1.3,
+          "boneCount": 32
+        },
+        {
+          "name": "FightShB",
+          "duration": 0.4667,
+          "boneCount": 32
+        },
+        {
+          "name": "FightShF",
+          "duration": 0.5333,
+          "boneCount": 32
+        },
+        {
+          "name": "FightSh_BWD",
+          "duration": 0.4667,
+          "boneCount": 32
+        },
+        {
+          "name": "FightSh_FWD",
+          "duration": 0.6667,
+          "boneCount": 32
+        },
+        {
+          "name": "FightSh_Left",
+          "duration": 0.6667,
+          "boneCount": 32
+        },
+        {
+          "name": "FightSh_Right",
+          "duration": 0.6667,
+          "boneCount": 32
+        },
+        {
+          "name": "flee_lkaround_01",
+          "duration": 2.0,
+          "boneCount": 16
+        },
+        {
+          "name": "FLOOR_hit",
+          "duration": 0.3667,
+          "boneCount": 26
+        },
+        {
+          "name": "FLOOR_hit_f",
+          "duration": 0.4,
+          "boneCount": 26
+        },
+        {
+          "name": "fucku",
+          "duration": 1.3333,
+          "boneCount": 13
+        },
+        {
+          "name": "gang_gunstand",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "gas_cwr",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "getup",
+          "duration": 2.3667,
+          "boneCount": 32
+        },
+        {
+          "name": "getup_front",
+          "duration": 1.7833,
+          "boneCount": 22
+        },
+        {
+          "name": "gum_eat",
+          "duration": 5.3333,
+          "boneCount": 22
+        },
+        {
+          "name": "GunCrouchBwd",
+          "duration": 1.0,
+          "boneCount": 32
+        },
+        {
+          "name": "GunCrouchFwd",
+          "duration": 0.7333,
+          "boneCount": 32
+        },
+        {
+          "name": "GunMove_BWD",
+          "duration": 1.0167,
+          "boneCount": 32
+        },
+        {
+          "name": "GunMove_FWD",
+          "duration": 1.0,
+          "boneCount": 32
+        },
+        {
+          "name": "GunMove_L",
+          "duration": 1.0,
+          "boneCount": 32
+        },
+        {
+          "name": "GunMove_R",
+          "duration": 1.0,
+          "boneCount": 32
+        },
+        {
+          "name": "Gun_2_IDLE",
+          "duration": 0.2667,
+          "boneCount": 26
+        },
+        {
+          "name": "GUN_BUTT",
+          "duration": 0.4333,
+          "boneCount": 26
+        },
+        {
+          "name": "GUN_BUTT_crouch",
+          "duration": 0.4333,
+          "boneCount": 26
+        },
+        {
+          "name": "Gun_stand",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "handscower",
+          "duration": 1.9167,
+          "boneCount": 22
+        },
+        {
+          "name": "handsup",
+          "duration": 0.8667,
+          "boneCount": 15
+        },
+        {
+          "name": "HitA_1",
+          "duration": 0.8833,
+          "boneCount": 26
+        },
+        {
+          "name": "HitA_2",
+          "duration": 0.6667,
+          "boneCount": 32
+        },
+        {
+          "name": "HitA_3",
+          "duration": 0.8333,
+          "boneCount": 32
+        },
+        {
+          "name": "HIT_back",
+          "duration": 0.5,
+          "boneCount": 26
+        },
+        {
+          "name": "HIT_behind",
+          "duration": 0.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "HIT_front",
+          "duration": 0.6,
+          "boneCount": 26
+        },
+        {
+          "name": "HIT_GUN_BUTT",
+          "duration": 0.5,
+          "boneCount": 26
+        },
+        {
+          "name": "HIT_L",
+          "duration": 0.6833,
+          "boneCount": 26
+        },
+        {
+          "name": "HIT_R",
+          "duration": 0.6,
+          "boneCount": 26
+        },
+        {
+          "name": "HIT_walk",
+          "duration": 0.3333,
+          "boneCount": 22
+        },
+        {
+          "name": "HIT_wall",
+          "duration": 0.6833,
+          "boneCount": 26
+        },
+        {
+          "name": "Idlestance_fat",
+          "duration": 1.65,
+          "boneCount": 32
+        },
+        {
+          "name": "idlestance_old",
+          "duration": 2.0,
+          "boneCount": 32
+        },
+        {
+          "name": "IDLE_armed",
+          "duration": 1.5,
+          "boneCount": 32
+        },
+        {
+          "name": "IDLE_chat",
+          "duration": 3.3167,
+          "boneCount": 10
+        },
+        {
+          "name": "IDLE_csaw",
+          "duration": 1.5,
+          "boneCount": 32
+        },
+        {
+          "name": "Idle_Gang1",
+          "duration": 1.65,
+          "boneCount": 32
+        },
+        {
+          "name": "IDLE_HBHB",
+          "duration": 2.6667,
+          "boneCount": 32
+        },
+        {
+          "name": "IDLE_stance",
+          "duration": 1.5,
+          "boneCount": 32
+        },
+        {
+          "name": "IDLE_taxi",
+          "duration": 0.8667,
+          "boneCount": 26
+        },
+        {
+          "name": "IDLE_tired",
+          "duration": 1.0,
+          "boneCount": 32
+        },
+        {
+          "name": "Jetpack_Idle",
+          "duration": 0.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "JOG_femaleA",
+          "duration": 0.75,
+          "boneCount": 32
+        },
+        {
+          "name": "JOG_maleA",
+          "duration": 0.75,
+          "boneCount": 32
+        },
+        {
+          "name": "JUMP_glide",
+          "duration": 0.5,
+          "boneCount": 32
+        },
+        {
+          "name": "JUMP_land",
+          "duration": 0.2333,
+          "boneCount": 26
+        },
+        {
+          "name": "JUMP_launch",
+          "duration": 0.2,
+          "boneCount": 32
+        },
+        {
+          "name": "JUMP_launch_R",
+          "duration": 0.2,
+          "boneCount": 32
+        },
+        {
+          "name": "KART_drive",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "KART_L",
+          "duration": 0.1333,
+          "boneCount": 32
+        },
+        {
+          "name": "KART_LB",
+          "duration": 0.0333,
+          "boneCount": 32
+        },
+        {
+          "name": "KART_R",
+          "duration": 0.1333,
+          "boneCount": 32
+        },
+        {
+          "name": "KD_left",
+          "duration": 0.8833,
+          "boneCount": 26
+        },
+        {
+          "name": "KD_right",
+          "duration": 0.8833,
+          "boneCount": 26
+        },
+        {
+          "name": "KO_shot_face",
+          "duration": 2.4333,
+          "boneCount": 22
+        },
+        {
+          "name": "KO_shot_front",
+          "duration": 0.5667,
+          "boneCount": 26
+        },
+        {
+          "name": "KO_shot_stom",
+          "duration": 3.1667,
+          "boneCount": 26
+        },
+        {
+          "name": "KO_skid_back",
+          "duration": 0.8167,
+          "boneCount": 26
+        },
+        {
+          "name": "KO_skid_front",
+          "duration": 1.1333,
+          "boneCount": 27
+        },
+        {
+          "name": "KO_spin_L",
+          "duration": 0.75,
+          "boneCount": 26
+        },
+        {
+          "name": "KO_spin_R",
+          "duration": 0.8167,
+          "boneCount": 25
+        },
+        {
+          "name": "pass_Smoke_in_car",
+          "duration": 1.7333,
+          "boneCount": 16
+        },
+        {
+          "name": "phone_in",
+          "duration": 2.3167,
+          "boneCount": 7
+        },
+        {
+          "name": "phone_out",
+          "duration": 1.65,
+          "boneCount": 7
+        },
+        {
+          "name": "phone_talk",
+          "duration": 2.0,
+          "boneCount": 8
+        },
+        {
+          "name": "Player_Sneak",
+          "duration": 1.3333,
+          "boneCount": 32
+        },
+        {
+          "name": "Player_Sneak_walkstart",
+          "duration": 0.3,
+          "boneCount": 32
+        },
+        {
+          "name": "roadcross",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "roadcross_female",
+          "duration": 4.0,
+          "boneCount": 32
+        },
+        {
+          "name": "roadcross_gang",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "roadcross_old",
+          "duration": 4.0,
+          "boneCount": 32
+        },
+        {
+          "name": "run_1armed",
+          "duration": 0.7333,
+          "boneCount": 27
+        },
+        {
+          "name": "run_armed",
+          "duration": 0.6833,
+          "boneCount": 29
+        },
+        {
+          "name": "run_civi",
+          "duration": 0.7333,
+          "boneCount": 32
+        },
+        {
+          "name": "run_csaw",
+          "duration": 0.6833,
+          "boneCount": 32
+        },
+        {
+          "name": "run_fat",
+          "duration": 0.8,
+          "boneCount": 32
+        },
+        {
+          "name": "run_fatold",
+          "duration": 0.8,
+          "boneCount": 32
+        },
+        {
+          "name": "run_gang1",
+          "duration": 0.8333,
+          "boneCount": 32
+        },
+        {
+          "name": "run_left",
+          "duration": 0.6667,
+          "boneCount": 22
+        },
+        {
+          "name": "run_old",
+          "duration": 0.8,
+          "boneCount": 32
+        },
+        {
+          "name": "run_right",
+          "duration": 0.6667,
+          "boneCount": 22
+        },
+        {
+          "name": "run_rocket",
+          "duration": 0.6833,
+          "boneCount": 29
+        },
+        {
+          "name": "Run_stop",
+          "duration": 0.6333,
+          "boneCount": 32
+        },
+        {
+          "name": "Run_stopR",
+          "duration": 0.6333,
+          "boneCount": 32
+        },
+        {
+          "name": "Run_Wuzi",
+          "duration": 0.75,
+          "boneCount": 32
+        },
+        {
+          "name": "SEAT_down",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "SEAT_idle",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "SEAT_up",
+          "duration": 1.15,
+          "boneCount": 26
+        },
+        {
+          "name": "SHOT_leftP",
+          "duration": 0.3,
+          "boneCount": 3
+        },
+        {
+          "name": "SHOT_partial",
+          "duration": 0.3667,
+          "boneCount": 3
+        },
+        {
+          "name": "SHOT_partial_B",
+          "duration": 0.3333,
+          "boneCount": 3
+        },
+        {
+          "name": "SHOT_rightP",
+          "duration": 0.3333,
+          "boneCount": 3
+        },
+        {
+          "name": "Shove_Partial",
+          "duration": 0.5333,
+          "boneCount": 16
+        },
+        {
+          "name": "Smoke_in_car",
+          "duration": 1.7333,
+          "boneCount": 16
+        },
+        {
+          "name": "sprint_civi",
+          "duration": 0.4667,
+          "boneCount": 29
+        },
+        {
+          "name": "sprint_panic",
+          "duration": 0.6,
+          "boneCount": 32
+        },
+        {
+          "name": "Sprint_Wuzi",
+          "duration": 0.6667,
+          "boneCount": 32
+        },
+        {
+          "name": "swat_run",
+          "duration": 0.6667,
+          "boneCount": 32
+        },
+        {
+          "name": "Swim_Tread",
+          "duration": 1.2833,
+          "boneCount": 32
+        },
+        {
+          "name": "Tap_hand",
+          "duration": 0.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "Tap_handP",
+          "duration": 0.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "turn_180",
+          "duration": 0.6167,
+          "boneCount": 26
+        },
+        {
+          "name": "Turn_L",
+          "duration": 0.8,
+          "boneCount": 32
+        },
+        {
+          "name": "Turn_R",
+          "duration": 0.8,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_civi",
+          "duration": 1.1167,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_csaw",
+          "duration": 1.0,
+          "boneCount": 32
+        },
+        {
+          "name": "Walk_DoorPartial",
+          "duration": 0.8,
+          "boneCount": 8
+        },
+        {
+          "name": "WALK_drunk",
+          "duration": 3.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "WALK_fat",
+          "duration": 1.3333,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_fatold",
+          "duration": 1.15,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_gang1",
+          "duration": 1.3833,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_gang2",
+          "duration": 1.3833,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_old",
+          "duration": 1.3833,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_player",
+          "duration": 1.1167,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_rocket",
+          "duration": 1.1333,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_shuffle",
+          "duration": 1.2,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_start",
+          "duration": 0.2667,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_start_armed",
+          "duration": 0.2667,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_start_csaw",
+          "duration": 0.2667,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_start_rocket",
+          "duration": 0.2667,
+          "boneCount": 32
+        },
+        {
+          "name": "Walk_Wuzi",
+          "duration": 1.15,
+          "boneCount": 32
+        },
+        {
+          "name": "WEAPON_crouch",
+          "duration": 1.3333,
+          "boneCount": 32
+        },
+        {
+          "name": "woman_idlestance",
+          "duration": 5.3333,
+          "boneCount": 32
+        },
+        {
+          "name": "woman_run",
+          "duration": 0.75,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_runbusy",
+          "duration": 0.6667,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_runfatold",
+          "duration": 1.2,
+          "boneCount": 31
+        },
+        {
+          "name": "woman_runpanic",
+          "duration": 0.6,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_runsexy",
+          "duration": 0.6833,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_walkbusy",
+          "duration": 1.0,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_walkfatold",
+          "duration": 1.2,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_walknorm",
+          "duration": 1.1167,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_walkold",
+          "duration": 1.2,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_walkpro",
+          "duration": 1.3333,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_walksexy",
+          "duration": 1.15,
+          "boneCount": 32
+        },
+        {
+          "name": "WOMAN_walkshop",
+          "duration": 0.95,
+          "boneCount": 32
+        },
+        {
+          "name": "XPRESSscratch",
+          "duration": 3.9667,
+          "boneCount": 26
+        },
+        {
+          "name": "WALK_armed",
+          "duration": 1.1333,
+          "boneCount": 32
+        },
+        {
+          "name": "run_player",
+          "duration": 0.7,
+          "boneCount": 29
+        },
+        {
+          "name": "IDLE_rocket",
+          "duration": 1.5,
+          "boneCount": 32
+        },
+        {
+          "name": "Hi_JYC",
+          "duration": 3.3333,
+          "boneCount": 10
+        },
+        {
+          "name": "Hit_JYC",
+          "duration": 3.3333,
+          "boneCount": 10
+        },
+        {
+          "name": "Bird_JYC",
+          "duration": 2.8,
+          "boneCount": 15
+        },
+        {
+          "name": "Thumbs_JYC",
+          "duration": 3.1667,
+          "boneCount": 15
+        },
+        {
+          "name": "Fuck_JYC",
+          "duration": 3.2,
+          "boneCount": 15
+        },
+        {
+          "name": "Fuck2_JYC",
+          "duration": 3.6667,
+          "boneCount": 9
+        }
+      ]
+    },
+    {
+      "packId": "buddy",
+      "packageName": "BUDDY",
+      "sourceFile": "buddy.ifp",
+      "jsonUrl": "/assets/anims/buddy.json",
+      "format": "ANP3",
+      "animationCount": 5,
+      "bytes": 38674,
+      "animations": [
+        {
+          "name": "buddy_crouchfire",
+          "duration": 0.8,
+          "boneCount": 15
+        },
+        {
+          "name": "buddy_crouchreload",
+          "duration": 1.4,
+          "boneCount": 15
+        },
+        {
+          "name": "buddy_fire",
+          "duration": 0.8,
+          "boneCount": 15
+        },
+        {
+          "name": "buddy_fire_poor",
+          "duration": 0.8,
+          "boneCount": 15
+        },
+        {
+          "name": "buddy_reload",
+          "duration": 1.4,
+          "boneCount": 15
+        }
+      ]
+    },
+    {
+      "packId": "chainsaw",
+      "packageName": "CHAINSAW",
+      "sourceFile": "chainsaw.ifp",
+      "jsonUrl": "/assets/anims/chainsaw.json",
+      "format": "ANP3",
+      "animationCount": 11,
+      "bytes": 265828,
+      "animations": [
+        {
+          "name": "CSAW_1",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "CSAW_2",
+          "duration": 1.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "CSAW_3",
+          "duration": 0.8667,
+          "boneCount": 26
+        },
+        {
+          "name": "CSAW_G",
+          "duration": 1.1667,
+          "boneCount": 26
+        },
+        {
+          "name": "CSAW_Hit_1",
+          "duration": 0.8333,
+          "boneCount": 26
+        },
+        {
+          "name": "CSAW_Hit_2",
+          "duration": 1.0667,
+          "boneCount": 26
+        },
+        {
+          "name": "CSAW_Hit_3",
+          "duration": 1.1333,
+          "boneCount": 26
+        },
+        {
+          "name": "csaw_part",
+          "duration": 0.1333,
+          "boneCount": 15
+        },
+        {
+          "name": "IDLE_csaw",
+          "duration": 1.5,
+          "boneCount": 32
+        },
+        {
+          "name": "WEAPON_csaw",
+          "duration": 1.3333,
+          "boneCount": 24
+        },
+        {
+          "name": "WEAPON_csawlo",
+          "duration": 1.9,
+          "boneCount": 24
+        }
+      ]
+    },
+    {
+      "packId": "dam_jump",
+      "packageName": "DAM_JUMP",
+      "sourceFile": "dam_jump.ifp",
+      "jsonUrl": "/assets/anims/dam_jump.json",
+      "format": "ANP3",
+      "animationCount": 7,
+      "bytes": 232907,
+      "animations": [
+        {
+          "name": "DAM_Dive_Loop",
+          "duration": 0.4667,
+          "boneCount": 32
+        },
+        {
+          "name": "DAM_Land",
+          "duration": 2.6,
+          "boneCount": 26
+        },
+        {
+          "name": "DAM_Launch",
+          "duration": 2.4,
+          "boneCount": 26
+        },
+        {
+          "name": "Jump_Roll",
+          "duration": 3.1667,
+          "boneCount": 26
+        },
+        {
+          "name": "SF_JumpWall",
+          "duration": 3.0,
+          "boneCount": 26
+        },
+        {
+          "name": "sprint_armed_JYC",
+          "duration": 0.4667,
+          "boneCount": 32
+        },
+        {
+          "name": "sprint_rpg_JYC",
+          "duration": 0.4667,
+          "boneCount": 32
+        }
+      ]
+    },
+    {
+      "packId": "flame",
+      "packageName": "FLAME",
+      "sourceFile": "flame.ifp",
+      "jsonUrl": "/assets/anims/flame.json",
+      "format": "ANP3",
+      "animationCount": 1,
+      "bytes": 4884,
+      "animations": [
+        {
+          "name": "FLAME_fire",
+          "duration": 0.8,
+          "boneCount": 13
+        }
+      ]
+    },
+    {
+      "packId": "grenade",
+      "packageName": "GRENADE",
+      "sourceFile": "grenade.ifp",
+      "jsonUrl": "/assets/anims/grenade.json",
+      "format": "ANP3",
+      "animationCount": 3,
+      "bytes": 19633,
+      "animations": [
+        {
+          "name": "WEAPON_start_throw",
+          "duration": 0.2,
+          "boneCount": 9
+        },
+        {
+          "name": "WEAPON_throw",
+          "duration": 0.8667,
+          "boneCount": 9
+        },
+        {
+          "name": "WEAPON_throwu",
+          "duration": 0.8667,
+          "boneCount": 9
+        }
+      ]
+    },
+    {
+      "packId": "knife",
+      "packageName": "KNIFE",
+      "sourceFile": "knife.ifp",
+      "jsonUrl": "/assets/anims/knife.json",
+      "format": "ANP3",
+      "animationCount": 16,
+      "bytes": 330423,
+      "animations": [
+        {
+          "name": "KILL_Knife_Ped_Damage",
+          "duration": 2.2333,
+          "boneCount": 26
+        },
+        {
+          "name": "KILL_Knife_Ped_Die",
+          "duration": 1.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "KILL_Knife_Player",
+          "duration": 2.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "KILL_Partial",
+          "duration": 0.0333,
+          "boneCount": 15
+        },
+        {
+          "name": "knife_1",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "knife_2",
+          "duration": 0.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "knife_3",
+          "duration": 0.8667,
+          "boneCount": 26
+        },
+        {
+          "name": "Knife_4",
+          "duration": 0.9,
+          "boneCount": 26
+        },
+        {
+          "name": "knife_block",
+          "duration": 0.4667,
+          "boneCount": 16
+        },
+        {
+          "name": "Knife_G",
+          "duration": 0.9,
+          "boneCount": 26
+        },
+        {
+          "name": "knife_hit_1",
+          "duration": 0.5667,
+          "boneCount": 26
+        },
+        {
+          "name": "knife_hit_2",
+          "duration": 0.6333,
+          "boneCount": 26
+        },
+        {
+          "name": "knife_hit_3",
+          "duration": 1.6,
+          "boneCount": 26
+        },
+        {
+          "name": "knife_IDLE",
+          "duration": 1.3,
+          "boneCount": 32
+        },
+        {
+          "name": "knife_part",
+          "duration": 0.5333,
+          "boneCount": 15
+        },
+        {
+          "name": "WEAPON_knifeidle",
+          "duration": 1.3,
+          "boneCount": 32
+        }
+      ]
+    },
+    {
+      "packId": "on_lookers",
+      "packageName": "ON_LOOKERS",
+      "sourceFile": "on_lookers.ifp",
+      "jsonUrl": "/assets/anims/on_lookers.json",
+      "format": "ANP3",
+      "animationCount": 29,
+      "bytes": 730449,
+      "animations": [
+        {
+          "name": "lkaround_in",
+          "duration": 0.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "lkaround_loop",
+          "duration": 7.0,
+          "boneCount": 26
+        },
+        {
+          "name": "lkaround_out",
+          "duration": 0.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "lkup_in",
+          "duration": 1.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "lkup_loop",
+          "duration": 5.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "lkup_out",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "lkup_point",
+          "duration": 3.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "panic_cower",
+          "duration": 6.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "panic_hide",
+          "duration": 6.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "panic_in",
+          "duration": 0.8333,
+          "boneCount": 26
+        },
+        {
+          "name": "panic_loop",
+          "duration": 1.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "panic_out",
+          "duration": 0.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "panic_point",
+          "duration": 6.0,
+          "boneCount": 26
+        },
+        {
+          "name": "panic_shout",
+          "duration": 8.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "Pointup_in",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "Pointup_loop",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "Pointup_out",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "Pointup_shout",
+          "duration": 3.0,
+          "boneCount": 26
+        },
+        {
+          "name": "point_loop",
+          "duration": 3.0,
+          "boneCount": 26
+        },
+        {
+          "name": "point_out",
+          "duration": 0.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "shout_01",
+          "duration": 2.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "shout_02",
+          "duration": 4.0,
+          "boneCount": 26
+        },
+        {
+          "name": "shout_in",
+          "duration": 1.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "shout_loop",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "shout_out",
+          "duration": 0.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "wave_in",
+          "duration": 0.8333,
+          "boneCount": 26
+        },
+        {
+          "name": "wave_loop",
+          "duration": 1.5,
+          "boneCount": 26
+        },
+        {
+          "name": "wave_out",
+          "duration": 0.8333,
+          "boneCount": 26
+        },
+        {
+          "name": "point_in",
+          "duration": 0.0333,
+          "boneCount": 26
+        }
+      ]
+    },
+    {
+      "packId": "parachute",
+      "packageName": "PARACHUTE",
+      "sourceFile": "parachute.ifp",
+      "jsonUrl": "/assets/anims/parachute.json",
+      "format": "ANP3",
+      "animationCount": 22,
+      "bytes": 515178,
+      "animations": [
+        {
+          "name": "FALL_skyDive",
+          "duration": 1.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "FALL_SkyDive_Accel",
+          "duration": 1.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "FALL_skyDive_DIE",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "FALL_SkyDive_L",
+          "duration": 1.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "FALL_SkyDive_R",
+          "duration": 1.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "PARA_decel",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "PARA_decel_O",
+          "duration": 2.0,
+          "boneCount": 30
+        },
+        {
+          "name": "PARA_float",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "PARA_float_O",
+          "duration": 2.0,
+          "boneCount": 30
+        },
+        {
+          "name": "PARA_Land",
+          "duration": 1.6667,
+          "boneCount": 26
+        },
+        {
+          "name": "PARA_Land_O",
+          "duration": 2.1667,
+          "boneCount": 30
+        },
+        {
+          "name": "PARA_Land_Water",
+          "duration": 2.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "PARA_Land_Water_O",
+          "duration": 2.1667,
+          "boneCount": 30
+        },
+        {
+          "name": "PARA_open",
+          "duration": 2.8333,
+          "boneCount": 26
+        },
+        {
+          "name": "PARA_open_O",
+          "duration": 2.3333,
+          "boneCount": 30
+        },
+        {
+          "name": "PARA_Rip_Land_O",
+          "duration": 0.9,
+          "boneCount": 30
+        },
+        {
+          "name": "PARA_Rip_Loop_O",
+          "duration": 1.0,
+          "boneCount": 30
+        },
+        {
+          "name": "PARA_Rip_O",
+          "duration": 0.2333,
+          "boneCount": 28
+        },
+        {
+          "name": "PARA_steerL",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "PARA_steerL_O",
+          "duration": 2.0,
+          "boneCount": 30
+        },
+        {
+          "name": "PARA_steerR",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "PARA_steerR_O",
+          "duration": 2.0,
+          "boneCount": 30
+        }
+      ]
+    },
+    {
+      "packId": "playidles",
+      "packageName": "PLAYIDLES",
+      "sourceFile": "playidles.ifp",
+      "jsonUrl": "/assets/anims/playidles.json",
+      "format": "ANP3",
+      "animationCount": 5,
+      "bytes": 194199,
+      "animations": [
+        {
+          "name": "shift",
+          "duration": 2.0,
+          "boneCount": 32
+        },
+        {
+          "name": "shldr",
+          "duration": 1.5,
+          "boneCount": 32
+        },
+        {
+          "name": "stretch",
+          "duration": 1.5,
+          "boneCount": 31
+        },
+        {
+          "name": "strleg",
+          "duration": 1.5,
+          "boneCount": 32
+        },
+        {
+          "name": "time",
+          "duration": 1.5,
+          "boneCount": 32
+        }
+      ]
+    },
+    {
+      "packId": "police",
+      "packageName": "POLICE",
+      "sourceFile": "police.ifp",
+      "jsonUrl": "/assets/anims/police.json",
+      "format": "ANP3",
+      "animationCount": 10,
+      "bytes": 414658,
+      "animations": [
+        {
+          "name": "CopTraf_Away",
+          "duration": 1.4667,
+          "boneCount": 26
+        },
+        {
+          "name": "CopTraf_Come",
+          "duration": 2.8667,
+          "boneCount": 26
+        },
+        {
+          "name": "CopTraf_Left",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "CopTraf_Stop",
+          "duration": 2.0,
+          "boneCount": 26
+        },
+        {
+          "name": "COP_getoutcar_LHS",
+          "duration": 0.8333,
+          "boneCount": 27
+        },
+        {
+          "name": "Cop_move_FWD",
+          "duration": 1.0,
+          "boneCount": 26
+        },
+        {
+          "name": "crm_drgbst_01",
+          "duration": 18.5667,
+          "boneCount": 26
+        },
+        {
+          "name": "Door_Kick",
+          "duration": 1.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "plc_drgbst_01",
+          "duration": 20.6,
+          "boneCount": 26
+        },
+        {
+          "name": "plc_drgbst_02",
+          "duration": 7.5667,
+          "boneCount": 26
+        }
+      ]
+    },
+    {
+      "packId": "python",
+      "packageName": "PYTHON",
+      "sourceFile": "python.ifp",
+      "jsonUrl": "/assets/anims/python.json",
+      "format": "ANP3",
+      "animationCount": 5,
+      "bytes": 36893,
+      "animations": [
+        {
+          "name": "python_crouchfire",
+          "duration": 1.1667,
+          "boneCount": 15
+        },
+        {
+          "name": "python_crouchreload",
+          "duration": 0.8,
+          "boneCount": 15
+        },
+        {
+          "name": "python_fire",
+          "duration": 1.1667,
+          "boneCount": 15
+        },
+        {
+          "name": "python_fire_poor",
+          "duration": 1.1667,
+          "boneCount": 15
+        },
+        {
+          "name": "python_reload",
+          "duration": 0.8,
+          "boneCount": 15
+        }
+      ]
+    },
+    {
+      "packId": "rifle",
+      "packageName": "RIFLE",
+      "sourceFile": "rifle.ifp",
+      "jsonUrl": "/assets/anims/rifle.json",
+      "format": "ANP3",
+      "animationCount": 5,
+      "bytes": 38202,
+      "animations": [
+        {
+          "name": "RIFLE_crouchfire",
+          "duration": 0.8,
+          "boneCount": 15
+        },
+        {
+          "name": "RIFLE_crouchload",
+          "duration": 1.4,
+          "boneCount": 15
+        },
+        {
+          "name": "RIFLE_fire",
+          "duration": 0.8,
+          "boneCount": 15
+        },
+        {
+          "name": "RIFLE_fire_poor",
+          "duration": 0.8,
+          "boneCount": 15
+        },
+        {
+          "name": "RIFLE_load",
+          "duration": 1.4,
+          "boneCount": 15
+        }
+      ]
+    },
+    {
+      "packId": "rocket",
+      "packageName": "ROCKET",
+      "sourceFile": "rocket.ifp",
+      "jsonUrl": "/assets/anims/rocket.json",
+      "format": "ANP3",
+      "animationCount": 5,
+      "bytes": 65625,
+      "animations": [
+        {
+          "name": "idle_rocket",
+          "duration": 1.6,
+          "boneCount": 32
+        },
+        {
+          "name": "RocketFire",
+          "duration": 0.9667,
+          "boneCount": 15
+        },
+        {
+          "name": "run_rocket",
+          "duration": 0.7667,
+          "boneCount": 32
+        },
+        {
+          "name": "walk_rocket",
+          "duration": 1.0667,
+          "boneCount": 32
+        },
+        {
+          "name": "WALK_start_rocket",
+          "duration": 0.2,
+          "boneCount": 32
+        }
+      ]
+    },
+    {
+      "packId": "shotgun",
+      "packageName": "SHOTGUN",
+      "sourceFile": "shotgun.ifp",
+      "jsonUrl": "/assets/anims/shotgun.json",
+      "format": "ANP3",
+      "animationCount": 3,
+      "bytes": 45409,
+      "animations": [
+        {
+          "name": "shotgun_crouchfire",
+          "duration": 1.4667,
+          "boneCount": 26
+        },
+        {
+          "name": "shotgun_fire",
+          "duration": 1.4667,
+          "boneCount": 15
+        },
+        {
+          "name": "shotgun_fire_poor",
+          "duration": 1.4667,
+          "boneCount": 15
+        }
+      ]
+    },
+    {
+      "packId": "silenced",
+      "packageName": "SILENCED",
+      "sourceFile": "silenced.ifp",
+      "jsonUrl": "/assets/anims/silenced.json",
+      "format": "ANP3",
+      "animationCount": 4,
+      "bytes": 49762,
+      "animations": [
+        {
+          "name": "CrouchReload",
+          "duration": 1.0,
+          "boneCount": 25
+        },
+        {
+          "name": "SilenceCrouchfire",
+          "duration": 0.9333,
+          "boneCount": 26
+        },
+        {
+          "name": "Silence_fire",
+          "duration": 0.8667,
+          "boneCount": 15
+        },
+        {
+          "name": "Silence_reload",
+          "duration": 0.8,
+          "boneCount": 15
+        }
+      ]
+    },
+    {
+      "packId": "swim",
+      "packageName": "SWIM",
+      "sourceFile": "swim.ifp",
+      "jsonUrl": "/assets/anims/swim.json",
+      "format": "ANP3",
+      "animationCount": 9,
+      "bytes": 70410,
+      "animations": [
+        {
+          "name": "Swim_Breast",
+          "duration": 1.3,
+          "boneCount": 32
+        },
+        {
+          "name": "SWIM_crawl",
+          "duration": 0.9,
+          "boneCount": 32
+        },
+        {
+          "name": "Swim_Dive_Under",
+          "duration": 1.0667,
+          "boneCount": 26
+        },
+        {
+          "name": "Swim_jumpout",
+          "duration": 0.3333,
+          "boneCount": 26
+        },
+        {
+          "name": "Swim_Tread",
+          "duration": 1.3,
+          "boneCount": 32
+        },
+        {
+          "name": "Swim_Under",
+          "duration": 1.5,
+          "boneCount": 26
+        },
+        {
+          "name": "Swim_Glide",
+          "duration": 1.4667,
+          "boneCount": 26
+        },
+        {
+          "name": "Tap_hand",
+          "duration": 0.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "Tap_handP",
+          "duration": 0.0333,
+          "boneCount": 26
+        }
+      ]
+    },
+    {
+      "packId": "sword",
+      "packageName": "SWORD",
+      "sourceFile": "sword.ifp",
+      "jsonUrl": "/assets/anims/sword.json",
+      "format": "ANP3",
+      "animationCount": 10,
+      "bytes": 181228,
+      "animations": [
+        {
+          "name": "sword_1",
+          "duration": 0.8667,
+          "boneCount": 26
+        },
+        {
+          "name": "sword_2",
+          "duration": 1.0667,
+          "boneCount": 26
+        },
+        {
+          "name": "sword_3",
+          "duration": 0.8,
+          "boneCount": 26
+        },
+        {
+          "name": "sword_4",
+          "duration": 1.1,
+          "boneCount": 26
+        },
+        {
+          "name": "sword_block",
+          "duration": 0.4667,
+          "boneCount": 16
+        },
+        {
+          "name": "Sword_Hit_1",
+          "duration": 0.8333,
+          "boneCount": 26
+        },
+        {
+          "name": "Sword_Hit_2",
+          "duration": 1.0333,
+          "boneCount": 26
+        },
+        {
+          "name": "Sword_Hit_3",
+          "duration": 0.8667,
+          "boneCount": 26
+        },
+        {
+          "name": "sword_IDLE",
+          "duration": 1.0,
+          "boneCount": 32
+        },
+        {
+          "name": "sword_part",
+          "duration": 0.6667,
+          "boneCount": 15
+        }
+      ]
+    },
+    {
+      "packId": "uzi",
+      "packageName": "UZI",
+      "sourceFile": "uzi.ifp",
+      "jsonUrl": "/assets/anims/uzi.json",
+      "format": "ANP3",
+      "animationCount": 5,
+      "bytes": 34689,
+      "animations": [
+        {
+          "name": "UZI_crouchfire",
+          "duration": 0.6333,
+          "boneCount": 26
+        },
+        {
+          "name": "UZI_crouchreload",
+          "duration": 1.4,
+          "boneCount": 15
+        },
+        {
+          "name": "UZI_fire",
+          "duration": 0.8,
+          "boneCount": 15
+        },
+        {
+          "name": "UZI_fire_poor",
+          "duration": 0.5333,
+          "boneCount": 15
+        },
+        {
+          "name": "UZI_reload",
+          "duration": 1.4,
+          "boneCount": 15
+        }
+      ]
+    }
+  ],
+  "actionMappings": {
+    "idle": {
+      "pack": "ped",
+      "clip": "IDLE_stance",
+      "femaleClip": "woman_idlestance",
+      "loop": true
+    },
+    "walk": {
+      "pack": "ped",
+      "clip": "WALK_player",
+      "femaleClip": "WOMAN_walknorm",
+      "loop": true
+    },
+    "walk_backward": {
+      "pack": "ped",
+      "clip": "FightSh_BWD",
+      "loop": true
+    },
+    "run": {
+      "pack": "ped",
+      "clip": "run_player",
+      "femaleClip": "woman_run",
+      "loop": true
+    },
+    "sprint": {
+      "pack": "ped",
+      "clip": "sprint_civi",
+      "loop": true
+    },
+    "jump": {
+      "pack": "ped",
+      "clip": "JUMP_launch",
+      "loop": false
+    },
+    "fall": {
+      "pack": "ped",
+      "clip": "FALL_fall",
+      "loop": true
+    },
+    "land": {
+      "pack": "ped",
+      "clip": "FALL_land",
+      "loop": false
+    },
+    "punch": {
+      "pack": "ped",
+      "clip": "FightA_1",
+      "loop": false
+    },
+    "kick": {
+      "pack": "ped",
+      "clip": "FightA_M",
+      "loop": false
+    },
+    "block": {
+      "pack": "ped",
+      "clip": "FightA_block",
+      "loop": true
+    },
+    "hit": {
+      "pack": "ped",
+      "clip": "HitA_1",
+      "loop": false
+    },
+    "hurt": {
+      "pack": "ped",
+      "clip": "DAM_stomach_frmFT",
+      "loop": false
+    },
+    "death": {
+      "pack": "ped",
+      "clip": "KO_shot_front",
+      "loop": false
+    },
+    "talk": {
+      "pack": "ped",
+      "clip": "IDLE_chat",
+      "loop": true
+    },
+    "wave": {
+      "pack": "on_lookers",
+      "clip": "wave_loop",
+      "loop": true
+    },
+    "point": {
+      "pack": "on_lookers",
+      "clip": "point_loop",
+      "loop": true
+    },
+    "sit": {
+      "pack": "ped",
+      "clip": "SEAT_idle",
+      "loop": true
+    },
+    "crouch": {
+      "pack": "ped",
+      "clip": "WEAPON_crouch",
+      "loop": true
+    },
+    "stand_up": {
+      "pack": "ped",
+      "clip": "getup",
+      "loop": false
+    },
+    "enter_vehicle": {
+      "pack": "ped",
+      "clip": "CAR_getin_LHS",
+      "loop": false
+    },
+    "exit_vehicle": {
+      "pack": "ped",
+      "clip": "CAR_getout_LHS",
+      "loop": false
+    },
+    "drive": {
+      "pack": "ped",
+      "clip": "Drive_L",
+      "loop": true
+    },
+    "drive_idle": {
+      "pack": "ped",
+      "clip": "CAR_sit",
+      "loop": true
+    }
+  }
+}
